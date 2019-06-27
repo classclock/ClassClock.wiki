@@ -7,7 +7,7 @@ The next step for ClassClock is to finish transitioning the app to React and add
   
 
 ## Next
-> After the essentials to make it work are done, the next priority is any other changes needed to allow multiple schools to use ClassClock (such as a "welcome" screen and "select/search for your school" screen) as well as cosmetic changes (potentially a logo/ui refresh) and other things to help ClassClock grow easily (unit tests, potentially an ed-fi data import tool)
+After the essentials to make it work are done, the next priority is any other changes needed to allow multiple schools to use ClassClock (such as a "welcome" screen and "select/search for your school" screen) as well as cosmetic changes (potentially a logo/ui refresh) and other things to help ClassClock grow easily (unit tests, potentially an ed-fi data import tool)
 
 
 ## Later
